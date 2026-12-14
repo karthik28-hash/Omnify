@@ -1,11 +1,11 @@
 <div align="center">
 
-# 🚀 SaaS.Ai
-### AI-Powered SaaS Web Application built using the PERN Stack
+# 🚀 Omnify
+### Represents Multiple AI Tools | AI-Powered Full-Stack Web Application built using the PERN Stack
 
 <p align="center">
   <b>Create. Generate. Review. Enhance.</b><br>
-  An AI-powered SaaS platform that helps users write articles, generate images, review resumes, and remove objects from images.
+  An AI-powered application that brings multiple productivity tools together, including AI article writing, image generation, resume review, and image object removal.
 </p>
 
 <br>
@@ -18,7 +18,7 @@
 ![License](https://img.shields.io/badge/License-MIT-success)
 
 ### 🌐 Live Demo
-https://saas-ai-frontend-navy.vercel.app/
+https://omnify-tools.vercel.app/
 
 </div>
 
@@ -26,11 +26,13 @@ https://saas-ai-frontend-navy.vercel.app/
 
 # 📖 Overview
 
-**SaaS.Ai** is a modern full-stack AI SaaS platform developed using the **PERN Stack (PostgreSQL, Express.js, React.js, Node.js)**.
+**Omnify** is a modern full-stack AI-powered web application developed using the **PERN Stack (PostgreSQL, Express.js, React.js, Node.js)**.
 
-The platform provides a collection of AI-powered productivity tools through an elegant dashboard while implementing secure authentication, premium subscriptions, protected routes, PostgreSQL database integration, and cloud storage.
+The platform brings multiple AI-powered productivity tools together through a unified dashboard, allowing users to generate articles, create images, review resumes, and remove unwanted objects from images.
 
-This project was built to gain hands-on experience in real-world full-stack development by integrating AI services, authentication, cloud storage, database management, and SaaS business logic into a production-style application.
+It also incorporates authentication, premium access features, PostgreSQL database integration, cloud image storage, and third-party AI service integrations.
+
+This project was built to gain hands-on experience in real-world full-stack development by integrating AI services, authentication, cloud storage, database management, and application-level subscription features into a single application.
 
 ---
 
@@ -60,7 +62,7 @@ Generate stunning AI images from text prompts.
 
 ## 🖼️ AI Object Removal
 
-Remove unwanted objects from uploaded images.
+Remove unwanted objects from uploaded images using AI-powered image processing.
 
 - Upload images
 - AI-powered object removal
@@ -91,6 +93,7 @@ Features include:
 - Public gallery
 - Like system
 - Community showcase
+- Shared image viewing
 
 ---
 
@@ -108,7 +111,7 @@ Secure authentication powered by Clerk.
 
 ## 💎 Premium Subscription
 
-Implements SaaS subscription logic with role-based access.
+Implements premium access features with subscription-based access control.
 
 ### Free Plan
 
@@ -147,7 +150,7 @@ Implements SaaS subscription logic with role-based access.
 
 ## Database
 
-- PostgreSQL
+- PostgreSQL (Neon)
 
 ---
 
@@ -167,7 +170,7 @@ Implements SaaS subscription logic with role-based access.
 
 ## AI Integration
 
-- Gemini/OpenAI Compatible API
+- Gemini API (OpenAI-compatible SDK)
 - ClipDrop APIs
 - AI Resume Analysis
 
@@ -216,6 +219,8 @@ Implements SaaS subscription logic with role-based access.
 ### Cloud & Storage
 
 - Cloudinary Integration
+- Image Upload and Storage
+- Cloud-based Asset Management
 
 ---
 
@@ -234,13 +239,13 @@ Implements SaaS subscription logic with role-based access.
 Throughout the development of this project, I encountered and solved several real-world engineering challenges.
 
 - ✅ Implemented secure authentication using Clerk
-- ✅ Built premium subscription authorization
+- ✅ Built premium subscription access controls
 - ✅ Integrated multiple AI services
 - ✅ Managed AI response limits and API handling
 - ✅ Implemented Cloudinary image uploads
-- ✅ Parsed and analyzed PDF resumes
+- ✅ Handled PDF resume uploads and analysis
 - ✅ Built protected backend APIs
-- ✅ Optimized PostgreSQL queries
+- ✅ Integrated PostgreSQL database operations
 - ✅ Implemented community image sharing
 - ✅ Designed reusable React components
 - ✅ Improved backend error handling
@@ -268,41 +273,4 @@ These challenges significantly improved my understanding of production-grade ful
 
 # 📚 What I Learned
 
-Building **SaaS.Ai** helped me strengthen my knowledge in:
-
-- Full Stack Development
-- SaaS Architecture
-- Authentication & Authorization
-- REST API Design
-- PostgreSQL Database Design
-- React Development
-- Backend Security
-- Cloud Storage Integration
-- AI API Integration
-- Production Deployment
-- Debugging Complex Applications
-- Writing Clean & Maintainable Code
-
----
-
-# 👨‍💻 Author
-
-## **B V Karthik**
-
-**Full Stack Developer | MERN/PERN Stack | AI Enthusiast**
-
-GitHub: https://github.com/karthik28-hash
-
----
-
-<div align="center">
-
-## ⭐ If you like this project, consider giving it a Star!
-
-It motivates me to build more open-source projects and continue learning.
-
-**Thank you for visiting my repository! 🚀**
-
-Built with **React, Express.js, Node.js, PostgreSQL, Clerk Authentication, Cloudinary, and AI APIs.**
-
-</div>
+Building **Omnify** helped me
