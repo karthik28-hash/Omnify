@@ -17,7 +17,7 @@ const Layout = () => {
         <img
           className="cursor-pointer w-32 sm:w-44"
           src={assets.logo}
-          alt="logo"
+          alt="Omnify logo"
           onClick={() => navigate("/")}
         />
         {sidebar ? (

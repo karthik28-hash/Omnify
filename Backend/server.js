@@ -4,11 +4,20 @@ import "dotenv/config";
 import { clerkMiddleware, requireAuth } from "@clerk/express";
 import aiRouter from "./routes/aiRoutes.js";
 import connectCloudinary from "./configs/cloudinary.js";
+import { verifyDatabaseConnection } from "./configs/db.js";
 import userRouter from "./routes/userRoutes.js";
 
 const app = express();
 
 await connectCloudinary();
+try {
+  await verifyDatabaseConnection();
+  console.log("PostgreSQL (Neon) connected successfully");
+} catch {
+  console.error(
+    "Server starting with degraded database connectivity; requests will retry on demand.",
+  );
+}
 
 app.use(cors());
 app.use(express.json());

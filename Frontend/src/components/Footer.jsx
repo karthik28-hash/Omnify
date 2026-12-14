@@ -29,9 +29,9 @@ export default function Footer() {
       </svg>
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-14">
         <div className="sm:col-span-2 lg:col-span-1">
-          <img className="h-9 cursor-pointer" src={assets.logo} alt="Logo" />
+          <img className="h-9 cursor-pointer" src={assets.logo} alt="Omnify Logo" />
           <p className="text-sm/7 mt-6">
-            Experience the power AI with SaaS.Ai. <br /> Transform your content
+            Experience the power of AI with Omnify – Represents Multiple AI Tools. <br /> Transform your content
             creation process with our suite of premium AI tools. Write articles,
             generate images, review resumes, and enhance your workflow with
             ease.
@@ -78,7 +78,7 @@ export default function Footer() {
       </div>
       <div className="flex flex-col md:flex-row items-center justify-between gap-4 py-4 border-t mt-6 border-slate-200">
         <p className="text-center">
-          Copyright 2026 © Saas.Ai All Right Reserved. Created by{" "}
+          Copyright 2026 © Omnify All Rights Reserved. Created by{" "}
           <span className="text-black font-semibold bg-linear-to-b from-indigo-600 to-indigo-800 rounded-md ">
             {" "}
             Karthik
